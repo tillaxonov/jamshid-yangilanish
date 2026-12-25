@@ -1,1 +1,1 @@
-{"notes":"Kassa bitta oynada ishlaydi: qayta ochilsa, ochiq turgani oldinga chiqadi. Chekda mahsulot bo'lsa, X bosilganda kassa yopilmaydi. Sotilmagan cheklar kompyuter o'chsa ham saqlanadi.","sha256":"34835561581c3b407f4c1333bab7fc6391c01f0e77239b45b30ed0566176d1dc","version":"0.23"}
+{"notes":"Ish stolidagi \"Jamshid admin panel\" kassa yopiq bo'lsa ham ochiladi. Kassa bitta oynada ishlaydi, chekda mahsulot bo'lsa X uni yopmaydi, sotilmagan cheklar saqlanadi.","sha256":"df5ff9d7fe28de8c84aef91c3b8c4e0744f5d2969ea4adad0300440be036ead9","version":"0.24"}

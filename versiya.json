@@ -1,1 +1,1 @@
-{"notes":"Do'konlar orasida tovar va narxlarni fayl bilan o'tkazish, boshqa do'konga yuk jo'natish va qabul qilish.","sha256":"9ec393b91f41488e0a504ad9bc9ced5aa2d523c48feb34914a23d0869cff2863","version":"0.22"}
+{"notes":"Kassa bitta oynada ishlaydi: qayta ochilsa, ochiq turgani oldinga chiqadi. Chekda mahsulot bo'lsa, X bosilganda kassa yopilmaydi. Sotilmagan cheklar kompyuter o'chsa ham saqlanadi.","sha256":"34835561581c3b407f4c1333bab7fc6391c01f0e77239b45b30ed0566176d1dc","version":"0.23"}
